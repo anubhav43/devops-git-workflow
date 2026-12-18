@@ -1,0 +1,13 @@
+# Logs and env
+*.log
+.env
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies and builds
+node_modules/
+__pycache__/
+dist/
